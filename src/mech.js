@@ -3,8 +3,10 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
-const RIM_COLOR = 0xb9d0dc;
-const SCAN_COLOR = new THREE.Color(0.225, 0.05, 0);
+/* Vite injects BASE_URL ('/' in dev, '/striker-eureka/' on GitHub Pages).
+ * Merging it into the URLs keeps runtime asset fetches correct under a subpath. */
+const BASE = import.meta.env.BASE_URL;
+const RIM_COLOR = 0xb9d0dc;const SCAN_COLOR = new THREE.Color(0.225, 0.05, 0);
 const HEAD_LIFT_AXIS = new THREE.Vector3(1, 0, 0); // servo parent space (= mech X at bind)
 const HEAD_LIFT_RAD = THREE.MathUtils.degToRad(-10); // negative = visor up
 const desatCache = new Map();
@@ -92,15 +94,15 @@ function desaturateTexture(tex, amount) {
 const USE_IDLE_ANIM = true;
 /* Versioned so browsers fetch the new bay GLB instead of a cached earlier
  * build under the same URL. Bump the query whenever striker-anim.glb changes. */
-const ANIM_URL = '/assets/striker-anim.glb?v=ph18gun20';
+const ANIM_URL = `${BASE}assets/striker-anim.glb?v=ph18gun20`;
 
 export async function loadMech({ onProgress }) {
-  const draco = new DRACOLoader().setDecoderPath('/draco/');
+  const draco = new DRACOLoader().setDecoderPath(`${BASE}draco/`);
   const loader = new GLTFLoader().setDRACOLoader(draco);
 
   // fetch the wire overlay while the hero mesh downloads; it only depends on
   // its own GLB, so there is no reason to wait for the first file to finish
-  const wirePromise = loader.loadAsync('/assets/striker-wire.glb');
+  const wirePromise = loader.loadAsync(`${BASE}assets/striker-wire.glb`);
   let gltf = null;
   let mixer = null;
   let idleAction = null;
@@ -213,7 +215,7 @@ export async function loadMech({ onProgress }) {
     }
   }
   if (!gltf) {
-    gltf = await loader.loadAsync('/assets/striker.glb', (e) => {
+    gltf = await loader.loadAsync(`${BASE}assets/striker.glb`, (e) => {
       if (e.lengthComputable && onProgress) onProgress(e.loaded / e.total);
     });
   }
