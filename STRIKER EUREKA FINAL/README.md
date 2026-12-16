@@ -1,9 +1,17 @@
 # ▶ START HERE — STRIKER EUREKA FINAL
 
 Everything in this folder is finished art for the Striker Eureka project.
-Same mech, two renderers: the **site** (real-time Three.js, in the browser)
-and **Blender** (Cycles, offline). Both are in closed / armed bay states, plus
-animated bay open-close loops.
+Same mech, two renderers: **Blender** (offline, clean studio light) and the
+**site** (live in the browser, rain and fog). Both are shown closed and armed,
+plus animations of the chest bay opening and closing.
+
+| Blender | Site |
+| --- | --- |
+| ![Blender render](blender-stills/armed-hero.png) | ![Site render in the rain](site-stills/armed-hero-rain.png) |
+
+| Blender: bay in action |
+| --- |
+| ![Bay opening and closing in Blender](blender-gifs/bay-threequarter-bay-open-close.gif) |
 
 ```
 STRIKER EUREKA FINAL/

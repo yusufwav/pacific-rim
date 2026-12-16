@@ -1,11 +1,41 @@
-# STRIKER EUREKA — Mark V Archive
+﻿# STRIKER EUREKA â€” Mark V Archive
 
-A real-time Three.js showcase of the Striker Eureka Jaeger (fan project).
-The mech is rendered live from a Draco-compressed GLB in a rain/fog scene
-with wet-floor reflections, directed foglight beams, a deep-scan sweep,
-GTAO, bloom and a steel-monochrome grade. No pre-rendered footage.
+It started as a Blender model. Now it stands in the rain in your browser.
 
-## Run
+| In Blender |
+| --- |
+| ![Striker Eureka chest armour in Blender](STRIKER%20EUREKA%20FINAL/blender-stills/armed-hero.png) |
+| Armour, decals, chest bay â€” all built and painted here. |
+
+| On the site |
+| --- |
+| ![Striker Eureka on the site, chest lit](STRIKER%20EUREKA%20FINAL/site-stills/closed-hero.png) |
+| Same mech, now lit by foglights with rain, reflections and film grain. Same scene, live in the browser. |
+
+| | |
+| --- | --- |
+| ![Chest doors closed](STRIKER%20EUREKA%20FINAL/site-stills/closed-chest.png) | ![Chest doors open, missiles out](STRIKER%20EUREKA%20FINAL/site-stills/armed-hero-rain.png) |
+| Doors shut. | Six missiles out. |
+
+| | |
+| --- | --- |
+| ![Blender close-up of the chest and shoulder](STRIKER%20EUREKA%20FINAL/blender-gifs/bay-threequarter-bay-open-close.gif) | |
+| Blender: the bay opening and closing. | |
+
+**Not a video.** It's a live 3D scene â€” real lights, real rain, and a chest missile bay that actually opens. Press the button and it fires its arms out.
+
+Want the full set of pictures and animations? They're all in
+[`STRIKER EUREKA FINAL/`](STRIKER%20EUREKA%20FINAL/), with a short guide in
+[its README](STRIKER%20EUREKA%20FINAL/README.md).
+
+## The build
+
+A real-time Three.js scene of the Striker Eureka Jaeger (fan project),
+rendered live from a Draco-compressed GLB in a rain/fog scene with wet-floor
+reflections, directed foglight beams, a deep-scan sweep, GTAO, bloom and a
+steel-monochrome grade. No pre-rendered footage.
+
+### Run
 
 ```powershell
 npm install
@@ -14,22 +44,22 @@ npm run build    # production build into dist/
 npm run preview
 ```
 
-Runs at 120 fps / ~62 draw calls on an RX 7600 at 1440×900; it auto-drops
+Runs at 120 fps / ~62 draw calls on an RX 7600 at 1440Ã—900; it auto-drops
 pixel ratio if sustained fps falls below 46.
 
-## Layout
+### Layout
 
-- `index.html` — HUD, hero copy, detector section, loader
-- `src/main.js` — renderer, wet reflective floor, fog cards, scroll/parallax camera, scan + missile-bay state machines
-- `src/mech.js` — GLB loading (Draco), Idle + additive BayOpen/BayClose clips, material look-dev (desaturated armour, rim light shader patch, feathered amber visor), draw-call merge, wireframe LOD overlay, rain splash-point sampling
-- `src/beams.js` — the only practical lights: two shoulder foglights + chest floodlight (point lights with additive cones and lamp sprites) plus three orange glows, all parented to the animated bones they sit on
-- `src/rain.js` — instanced rain streaks, surface splash bursts, ground rings; tinted by the beam lights
-- `src/post.js` — EffectComposer chain: Render → GTAO → Bloom → Grade → SMAA → Output
-- `public/assets/striker.glb` — solid model (Draco, ~7 MB); `striker-wire.glb` — decimated wire LOD used for the scan sweep
-- `public/draco/` — Draco decoder modules
-- `tools/` — headless Edge/Puppeteer harnesses (not shipped): `shot.mjs` screenshots, `flicker.mjs` per-frame black-drop detector, Blender export/inspection scripts
+- `index.html` â€” HUD, hero copy, detector section, loader
+- `src/main.js` â€” renderer, wet reflective floor, fog cards, scroll/parallax camera, scan + missile-bay state machines
+- `src/mech.js` â€” GLB loading (Draco), Idle + additive BayOpen/BayClose clips, material look-dev (desaturated armour, rim light shader patch, feathered amber visor), draw-call merge, wireframe LOD overlay, rain splash-point sampling
+- `src/beams.js` â€” the only practical lights: two shoulder foglights + chest floodlight (point lights with additive cones and lamp sprites) plus three orange glows, all parented to the animated bones they sit on
+- `src/rain.js` â€” instanced rain streaks, surface splash bursts, ground rings; tinted by the beam lights
+- `src/post.js` â€” EffectComposer chain: Render â†’ GTAO â†’ Bloom â†’ Grade â†’ SMAA â†’ Output
+- `public/assets/striker.glb` â€” solid model (Draco, ~7 MB); `striker-wire.glb` â€” decimated wire LOD used for the scan sweep
+- `public/draco/` â€” Draco decoder modules
+- `tools/` â€” headless Edge/Puppeteer harnesses (not shipped): `shot.mjs` screenshots, `flicker.mjs` per-frame black-drop detector, Blender export/inspection scripts
 
-## Assets
+### Assets
 
 Model source: `Striker+Eureka+Rigged.blend` (not in this repo), from Sketchfab:
 https://sketchfab.com/3d-models/striker-eurekastriker-berserkerrigged-bb0d95c2ba5b4bf0baa0748d052beb6f
@@ -38,7 +68,7 @@ https://sketchfab.com/3d-models/striker-eurekastriker-berserkerrigged-bb0d95c2ba
 
 - **The source .blend is rigged, but has no body animation.** It contains one
   armature (`Striker_Eureka`, 410 bones) with `ARMATURE` modifiers on the
-  meshes, and exactly four actions — `L_Blade1Action`, `L_Blade2Action`,
+  meshes, and exactly four actions ÔÇö `L_Blade1Action`, `L_Blade2Action`,
   `R_Blade1Action`, `R_Blade2Action`, 25 frames each (blade deploy only).
   Body animation is authored by the build scripts below.
 - **The static website GLB is not rigged.** `tools/export_blend.py` applies
@@ -75,7 +105,7 @@ https://sketchfab.com/3d-models/striker-eurekastriker-berserkerrigged-bb0d95c2ba
   the walk back on the site. `build_walk.py` writes only the walk paths, so
   it cannot overwrite the live idle.
 - **Chest bay (shipped):** the WMB2x90 six-tube launcher is built in
-  `tools/striker-bay.blend` — the two pectoral plates were extracted intact
+  `tools/striker-bay.blend` ÔÇö the two pectoral plates were extracted intact
   from `Chest` as hinged doors (`Bay_Door.L/R` bones under `DEF-spine.003`,
   outer surfaces unchanged), with contoured inner liners, tapered ribs
   and rotary latches, a fitted rim frame, and six stepped
@@ -85,21 +115,21 @@ https://sketchfab.com/3d-models/striker-eurekastriker-berserkerrigged-bb0d95c2ba
   Each launcher rides its own `Bay_GunNN` bone and **pops diagonally
   forward/up out of the chest** into the armed position, while the arms
   swing into a braced firing guard (FK controls, fists curled) and the
-  Jaeger settles into a planted-foot crouch — torso drops as one piece,
-  spine hunches, IK knees bend, feet stay planted — and everything returns
-  on close/scan. At full extension the six launchers pitch another 20° above
+  Jaeger settles into a planted-foot crouch ÔÇö torso drops as one piece,
+  spine hunches, IK knees bend, feet stay planted ÔÇö and everything returns
+  on close/scan. At full extension the six launchers pitch another 20┬░ above
   their original armed angle and the head servos lift both the visor control
-  and the visible head 10°; the
+  and the visible head 10┬░; the
   shoulder lamps, chest flood and orange glows are parented to their bones,
   so the whole light rig rides the squat. **OPEN BAY** (hero
-  button or `B` key) plays `BayOpen` (doors to 96°, then the launchers pop
+  button or `B` key) plays `BayOpen` (doors to 96┬░, then the launchers pop
   centre-out with overshoot/settle) layered over the idle; **CLOSE BAY**
   retracts the launchers first, then latches the doors. Because the exporter
   bakes every bone into every clip, `src/mech.js` converts the bay clips to
   **additive deltas** and plays them over the full Idle clip (only `Bay_*`
   bones are exclusive to the bay), so the squat, doors, guns and arms layer
   on top of the visible Idle look-around instead of averaging with it. Two
-  servo parents add the 10° lift to both head chains: `HeadLiftServo` above
+  servo parents add the 10┬░ lift to both head chains: `HeadLiftServo` above
   the `head` control (visor light) and `HeadDeformLiftServo` above
   `DEF-spine006` (the bone that carries the visible `Head 1` mesh). A scan forces the bay
   shut and fades it to bind pose with the idle so the wire overlay aligns.
@@ -112,7 +142,7 @@ https://sketchfab.com/3d-models/striker-eurekastriker-berserkerrigged-bb0d95c2ba
   `tools/striker-anim-prebay.glb` predates the bay entirely; copy either
   over `striker-anim.glb` to revert.
 - Component-level posing without the skeleton is still possible via the 65
-  named static parts (`public/assets/striker-meta.json`) — that is the
+  named static parts (`public/assets/striker-meta.json`) ÔÇö that is the
   separate teardown project.
 
 The GLBs in `public/assets/` were exported headlessly with textures
@@ -122,7 +152,7 @@ faceplate as real geometry (`SE_Visor`). See `tools/export_blend.py`.
 ## Scene direction: atmosphere and wetness
 
 Reference used: `pacific-rim-gipsy-danger.avif`. Note that is **Gipsy
-Avenger, a different Jaeger** — borrow only the atmosphere, lighting and
+Avenger, a different Jaeger** ÔÇö borrow only the atmosphere, lighting and
 wetness principles, not its design (chest turbine reactor, decals, head).
 The ship in that image is not part of the target look. The current scene is
 deliberately a studio void (hero mech on an infinite reflective floor).
@@ -146,7 +176,7 @@ floor), yet reads dry next to the reference. The missing pieces were:
 
 - **Droplet normals.** Thousands of tiny beads on the surface, each
   perturbing the normal at high frequency. Highlights from the point lights
-  break into sparkles instead of one smooth sheen — this is the main signal
+  break into sparkles instead of one smooth sheen ÔÇö this is the main signal
   that a surface is rain-wet rather than polished.
 - **Rivulets.** Vertical streaks running down the armour: in the streaks the
   surface is darker (water darkens the paint beneath it) and smoother
@@ -156,7 +186,7 @@ floor), yet reads dry next to the reference. The missing pieces were:
   `onBeforeCompile` patch in `src/mech.js`) gives a second, sharp specular
   layer on top of the paint's own reflection.
 - **Pooling.** Water collects in panel lines and crevices, darkening them
-  and smoothing their roughness — wet darkening beyond what the ORM/AO maps
+  and smoothing their roughness ÔÇö wet darkening beyond what the ORM/AO maps
   already do.
 
 Implemented procedurally in the `onBeforeCompile` patch in `src/mech.js`
@@ -184,7 +214,7 @@ brighter inside).
   `tools/flicker.mjs` (60 s, 0 drops) and `tools/gridprobe.mjs` (full-frame
   grid, 60 s, 0 drops).
 - The "teardown module" (separate clickable components) is intentionally not
-  part of this site — it is a separate project.
+  part of this site ÔÇö it is a separate project.
 - `vite.config.js` excludes `tools/` and `dist/` from the dev watcher;
   screenshot writes there otherwise crash Vite's Windows watcher (EBUSY).
 
@@ -193,3 +223,4 @@ brighter inside).
 - Mouse move: camera parallax
 - Scroll: mech rotates / sinks as the detector section engages
 - `S` key or **RUN DEEP SCAN**: wireframe scan sweep up the armour
+
