@@ -1,0 +1,6118 @@
+{
+ "file": "C:\\Users\\Yusuf\\Downloads\\Striker+Eureka+Rigged.blend",
+ "unit_scale": 1.0,
+ "meshes": [
+  {
+   "name": "Chest",
+   "type": "MESH",
+   "tris": 97137,
+   "verts": 128242,
+   "mats": [
+    "SE_Body",
+    "SE_Internals",
+    "SE_Limbs",
+    "SE_Lights"
+   ],
+   "loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "dims": [
+    24.242,
+    26.536,
+    33.863
+   ],
+   "world_loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "ChestFoillerMesh",
+   "type": "MESH",
+   "tris": 240,
+   "verts": 147,
+   "mats": [
+    "SE_Body"
+   ],
+   "loc": [
+    -0.0,
+    -0.062,
+    40.359
+   ],
+   "dims": [
+    20.272,
+    15.499,
+    16.446
+   ],
+   "world_loc": [
+    -0.0,
+    -0.062,
+    40.359
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ]
+   ],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "Head 1",
+   "type": "MESH",
+   "tris": 18326,
+   "verts": 23784,
+   "mats": [
+    "SE_Body",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    0.0,
+    -2.079,
+    65.583
+   ],
+   "dims": [
+    6.676,
+    10.032,
+    7.459
+   ],
+   "world_loc": [
+    0.0,
+    -2.079,
+    65.583
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Bicep001",
+   "type": "MESH",
+   "tris": 5788,
+   "verts": 7800,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    9.096,
+    8.47,
+    15.761
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Bicep001.002",
+   "type": "MESH",
+   "tris": 524,
+   "verts": 586,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    2.451,
+    1.082,
+    3.102
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Bicep001.003",
+   "type": "MESH",
+   "tris": 544,
+   "verts": 616,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    1.837,
+    1.132,
+    3.065
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Bicep001.004",
+   "type": "MESH",
+   "tris": 6446,
+   "verts": 9147,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    4.946,
+    5.764,
+    4.356
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Blade1",
+   "type": "MESH",
+   "tris": 396,
+   "verts": 435,
+   "mats": [
+    "SE_Limbs"
+   ],
+   "loc": [
+    18.675,
+    -7.95,
+    43.529
+   ],
+   "dims": [
+    8.413,
+    20.832,
+    0.773
+   ],
+   "world_loc": [
+    18.675,
+    -7.95,
+    43.529
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Blade2",
+   "type": "MESH",
+   "tris": 356,
+   "verts": 395,
+   "mats": [
+    "SE_Limbs"
+   ],
+   "loc": [
+    20.262,
+    -5.204,
+    40.825
+   ],
+   "dims": [
+    9.914,
+    15.759,
+    0.907
+   ],
+   "world_loc": [
+    20.262,
+    -5.204,
+    40.825
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Calve001",
+   "type": "MESH",
+   "tris": 9820,
+   "verts": 12987,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    8.62,
+    12.905,
+    20.482
+   ],
+   "world_loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Foot001",
+   "type": "MESH",
+   "tris": 9906,
+   "verts": 13899,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    8.258,
+    16.475,
+    9.024
+   ],
+   "world_loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_FootFinger003",
+   "type": "MESH",
+   "tris": 563,
+   "verts": 829,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    2.736,
+    3.043,
+    2.222
+   ],
+   "world_loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_FootFinger004",
+   "type": "MESH",
+   "tris": 625,
+   "verts": 822,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    3.188,
+    3.204,
+    2.36
+   ],
+   "world_loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Forearms001",
+   "type": "MESH",
+   "tris": 8523,
+   "verts": 12844,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "dims": [
+    9.49,
+    17.924,
+    21.373
+   ],
+   "world_loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_INdexFinger004",
+   "type": "MESH",
+   "tris": 462,
+   "verts": 690,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    14.423,
+    -13.662,
+    35.21
+   ],
+   "dims": [
+    1.292,
+    1.042,
+    1.454
+   ],
+   "world_loc": [
+    14.423,
+    -13.662,
+    35.21
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_INdexFinger005",
+   "type": "MESH",
+   "tris": 790,
+   "verts": 1092,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    15.132,
+    -13.119,
+    36.185
+   ],
+   "dims": [
+    1.693,
+    1.679,
+    1.94
+   ],
+   "world_loc": [
+    15.132,
+    -13.12,
+    36.185
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_INdexFinger006",
+   "type": "MESH",
+   "tris": 516,
+   "verts": 639,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    15.685,
+    -12.038,
+    37.556
+   ],
+   "dims": [
+    1.962,
+    2.336,
+    2.496
+   ],
+   "world_loc": [
+    15.685,
+    -12.038,
+    37.556
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_MiddleFinger004",
+   "type": "MESH",
+   "tris": 498,
+   "verts": 714,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    15.07,
+    -13.281,
+    34.172
+   ],
+   "dims": [
+    1.318,
+    1.194,
+    1.512
+   ],
+   "world_loc": [
+    15.07,
+    -13.281,
+    34.172
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_MiddleFinger005",
+   "type": "MESH",
+   "tris": 774,
+   "verts": 1084,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    15.793,
+    -12.642,
+    35.176
+   ],
+   "dims": [
+    1.808,
+    1.791,
+    2.027
+   ],
+   "world_loc": [
+    15.793,
+    -12.642,
+    35.176
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_MiddleFinger006",
+   "type": "MESH",
+   "tris": 524,
+   "verts": 669,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    16.305,
+    -11.466,
+    36.616
+   ],
+   "dims": [
+    2.186,
+    2.457,
+    2.605
+   ],
+   "world_loc": [
+    16.305,
+    -11.466,
+    36.616
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Pinky004",
+   "type": "MESH",
+   "tris": 460,
+   "verts": 667,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    15.614,
+    -11.059,
+    33.117
+   ],
+   "dims": [
+    1.147,
+    1.088,
+    1.274
+   ],
+   "world_loc": [
+    15.614,
+    -11.059,
+    33.117
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Pinky005",
+   "type": "MESH",
+   "tris": 776,
+   "verts": 1063,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    16.276,
+    -10.491,
+    33.956
+   ],
+   "dims": [
+    1.489,
+    1.534,
+    1.763
+   ],
+   "world_loc": [
+    16.276,
+    -10.491,
+    33.956
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Pinky006",
+   "type": "MESH",
+   "tris": 518,
+   "verts": 633,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    16.752,
+    -9.507,
+    35.23
+   ],
+   "dims": [
+    1.916,
+    2.153,
+    2.3
+   ],
+   "world_loc": [
+    16.752,
+    -9.507,
+    35.23
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_RingFinger004",
+   "type": "MESH",
+   "tris": 436,
+   "verts": 648,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    15.421,
+    -12.366,
+    33.371
+   ],
+   "dims": [
+    1.315,
+    1.198,
+    1.513
+   ],
+   "world_loc": [
+    15.421,
+    -12.366,
+    33.371
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_RingFinger005",
+   "type": "MESH",
+   "tris": 744,
+   "verts": 1061,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    16.138,
+    -11.723,
+    34.376
+   ],
+   "dims": [
+    1.77,
+    1.771,
+    1.99
+   ],
+   "world_loc": [
+    16.138,
+    -11.723,
+    34.376
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_RingFinger006",
+   "type": "MESH",
+   "tris": 516,
+   "verts": 655,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    16.642,
+    -10.543,
+    35.816
+   ],
+   "dims": [
+    2.119,
+    2.421,
+    2.545
+   ],
+   "world_loc": [
+    16.642,
+    -10.543,
+    35.816
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Shoulder001",
+   "type": "MESH",
+   "tris": 1598,
+   "verts": 1751,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    10.525,
+    0.976,
+    61.492
+   ],
+   "dims": [
+    12.033,
+    9.118,
+    9.797
+   ],
+   "world_loc": [
+    10.525,
+    0.976,
+    61.492
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Thumb003",
+   "type": "MESH",
+   "tris": 650,
+   "verts": 963,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    13.661,
+    -11.577,
+    39.139
+   ],
+   "dims": [
+    1.584,
+    2.139,
+    2.003
+   ],
+   "world_loc": [
+    13.661,
+    -11.577,
+    39.139
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Thumb004",
+   "type": "MESH",
+   "tris": 1008,
+   "verts": 1349,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    14.729,
+    -10.317,
+    39.692
+   ],
+   "dims": [
+    2.473,
+    2.613,
+    2.254
+   ],
+   "world_loc": [
+    14.729,
+    -10.317,
+    39.692
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Wrist001",
+   "type": "MESH",
+   "tris": 3733,
+   "verts": 5421,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    4.061,
+    6.986,
+    6.719
+   ],
+   "world_loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "L_Wrist001.001",
+   "type": "MESH",
+   "tris": 392,
+   "verts": 548,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    15.643,
+    -10.043,
+    39.401
+   ],
+   "dims": [
+    2.27,
+    2.198,
+    2.099
+   ],
+   "world_loc": [
+    15.643,
+    -10.043,
+    39.401
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "Neck",
+   "type": "MESH",
+   "tris": 5802,
+   "verts": 7147,
+   "mats": [
+    "SE_Body",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    0.0,
+    -2.709,
+    60.52
+   ],
+   "dims": [
+    4.514,
+    6.323,
+    5.092
+   ],
+   "world_loc": [
+    0.0,
+    -2.709,
+    60.52
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ]
+   ],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Bicep",
+   "type": "MESH",
+   "tris": 5788,
+   "verts": 7800,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    9.096,
+    8.488,
+    15.761
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Bicep.002",
+   "type": "MESH",
+   "tris": 544,
+   "verts": 616,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    1.837,
+    1.132,
+    3.065
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Bicep.003",
+   "type": "MESH",
+   "tris": 524,
+   "verts": 586,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    2.451,
+    1.082,
+    3.102
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Bicep.004",
+   "type": "MESH",
+   "tris": 6446,
+   "verts": 9147,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    4.946,
+    5.764,
+    4.356
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Blade1",
+   "type": "MESH",
+   "tris": 396,
+   "verts": 435,
+   "mats": [
+    "SE_Limbs"
+   ],
+   "loc": [
+    -18.675,
+    -7.95,
+    43.529
+   ],
+   "dims": [
+    12.093,
+    19.077,
+    0.647
+   ],
+   "world_loc": [
+    -18.675,
+    -7.95,
+    43.529
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Blade2",
+   "type": "MESH",
+   "tris": 356,
+   "verts": 395,
+   "mats": [
+    "SE_Limbs"
+   ],
+   "loc": [
+    -20.262,
+    -5.204,
+    40.825
+   ],
+   "dims": [
+    12.967,
+    13.512,
+    0.635
+   ],
+   "world_loc": [
+    -20.262,
+    -5.204,
+    40.825
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Calve",
+   "type": "MESH",
+   "tris": 9820,
+   "verts": 12988,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    8.62,
+    12.905,
+    20.482
+   ],
+   "world_loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Foot",
+   "type": "MESH",
+   "tris": 9906,
+   "verts": 13899,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    8.258,
+    16.475,
+    9.024
+   ],
+   "world_loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_FootFinger1",
+   "type": "MESH",
+   "tris": 563,
+   "verts": 829,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    2.736,
+    3.043,
+    2.222
+   ],
+   "world_loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_FootFinger2",
+   "type": "MESH",
+   "tris": 625,
+   "verts": 822,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    3.188,
+    3.204,
+    2.36
+   ],
+   "world_loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Forearms",
+   "type": "MESH",
+   "tris": 8523,
+   "verts": 12844,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals",
+    "SE_Lights"
+   ],
+   "loc": [
+    -17.604,
+    2.388,
+    50.401
+   ],
+   "dims": [
+    9.49,
+    17.928,
+    21.37
+   ],
+   "world_loc": [
+    -17.604,
+    2.388,
+    50.401
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_INdexFinger1",
+   "type": "MESH",
+   "tris": 462,
+   "verts": 690,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -14.423,
+    -13.662,
+    35.21
+   ],
+   "dims": [
+    1.292,
+    1.042,
+    1.454
+   ],
+   "world_loc": [
+    -14.423,
+    -13.662,
+    35.21
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_INdexFinger2",
+   "type": "MESH",
+   "tris": 790,
+   "verts": 1092,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -15.132,
+    -13.119,
+    36.185
+   ],
+   "dims": [
+    1.693,
+    1.679,
+    1.94
+   ],
+   "world_loc": [
+    -15.132,
+    -13.119,
+    36.185
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_INdexFinger3",
+   "type": "MESH",
+   "tris": 516,
+   "verts": 639,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -15.685,
+    -12.038,
+    37.556
+   ],
+   "dims": [
+    1.962,
+    2.336,
+    2.496
+   ],
+   "world_loc": [
+    -15.685,
+    -12.038,
+    37.556
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_MiddleFinger1 1",
+   "type": "MESH",
+   "tris": 498,
+   "verts": 714,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -15.07,
+    -13.281,
+    34.173
+   ],
+   "dims": [
+    1.318,
+    1.194,
+    1.512
+   ],
+   "world_loc": [
+    -15.07,
+    -13.281,
+    34.173
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_MiddleFinger2 1",
+   "type": "MESH",
+   "tris": 774,
+   "verts": 1084,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -15.793,
+    -12.642,
+    35.176
+   ],
+   "dims": [
+    1.808,
+    1.791,
+    2.027
+   ],
+   "world_loc": [
+    -15.793,
+    -12.642,
+    35.176
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_MiddleFinger3",
+   "type": "MESH",
+   "tris": 524,
+   "verts": 669,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -16.305,
+    -11.466,
+    36.616
+   ],
+   "dims": [
+    2.186,
+    2.457,
+    2.605
+   ],
+   "world_loc": [
+    -16.305,
+    -11.466,
+    36.616
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Pinky1 1",
+   "type": "MESH",
+   "tris": 460,
+   "verts": 667,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -15.614,
+    -11.059,
+    33.117
+   ],
+   "dims": [
+    1.147,
+    1.088,
+    1.274
+   ],
+   "world_loc": [
+    -15.614,
+    -11.059,
+    33.117
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Pinky2 1",
+   "type": "MESH",
+   "tris": 776,
+   "verts": 1063,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -16.276,
+    -10.491,
+    33.956
+   ],
+   "dims": [
+    1.489,
+    1.534,
+    1.763
+   ],
+   "world_loc": [
+    -16.276,
+    -10.491,
+    33.956
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Pinky3",
+   "type": "MESH",
+   "tris": 518,
+   "verts": 633,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -16.752,
+    -9.507,
+    35.23
+   ],
+   "dims": [
+    1.916,
+    2.153,
+    2.3
+   ],
+   "world_loc": [
+    -16.752,
+    -9.507,
+    35.23
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_RingFinger1 1",
+   "type": "MESH",
+   "tris": 436,
+   "verts": 648,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -15.421,
+    -12.366,
+    33.371
+   ],
+   "dims": [
+    1.315,
+    1.198,
+    1.513
+   ],
+   "world_loc": [
+    -15.421,
+    -12.366,
+    33.371
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_RingFinger2 1",
+   "type": "MESH",
+   "tris": 744,
+   "verts": 1061,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -16.138,
+    -11.723,
+    34.376
+   ],
+   "dims": [
+    1.77,
+    1.771,
+    1.99
+   ],
+   "world_loc": [
+    -16.138,
+    -11.723,
+    34.376
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_RingFinger3",
+   "type": "MESH",
+   "tris": 516,
+   "verts": 655,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -16.642,
+    -10.543,
+    35.816
+   ],
+   "dims": [
+    2.119,
+    2.421,
+    2.545
+   ],
+   "world_loc": [
+    -16.642,
+    -10.543,
+    35.816
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Shoulder",
+   "type": "MESH",
+   "tris": 1598,
+   "verts": 1751,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -10.525,
+    0.976,
+    61.492
+   ],
+   "dims": [
+    12.033,
+    9.118,
+    9.797
+   ],
+   "world_loc": [
+    -10.525,
+    0.976,
+    61.492
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Thigh",
+   "type": "MESH",
+   "tris": 17113,
+   "verts": 21218,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    9.764,
+    12.083,
+    20.606
+   ],
+   "world_loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Thigh001",
+   "type": "MESH",
+   "tris": 17113,
+   "verts": 21218,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    9.764,
+    12.083,
+    20.606
+   ],
+   "world_loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Thumb1 1",
+   "type": "MESH",
+   "tris": 650,
+   "verts": 963,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -13.661,
+    -11.577,
+    39.139
+   ],
+   "dims": [
+    1.584,
+    2.139,
+    2.003
+   ],
+   "world_loc": [
+    -13.661,
+    -11.577,
+    39.139
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Thumb2 1",
+   "type": "MESH",
+   "tris": 1008,
+   "verts": 1349,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -14.729,
+    -10.317,
+    39.692
+   ],
+   "dims": [
+    2.473,
+    2.613,
+    2.255
+   ],
+   "world_loc": [
+    -14.729,
+    -10.317,
+    39.692
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Wrist",
+   "type": "MESH",
+   "tris": 3733,
+   "verts": 5421,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    4.061,
+    6.986,
+    6.72
+   ],
+   "world_loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "R_Wrist.001",
+   "type": "MESH",
+   "tris": 392,
+   "verts": 548,
+   "mats": [
+    "SE_Limbs",
+    "SE_Internals"
+   ],
+   "loc": [
+    -15.643,
+    -10.043,
+    39.402
+   ],
+   "dims": [
+    2.27,
+    2.198,
+    2.099
+   ],
+   "world_loc": [
+    -15.643,
+    -10.043,
+    39.402
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "Root",
+   "type": "MESH",
+   "tris": 18234,
+   "verts": 22616,
+   "mats": [
+    "SE_Body",
+    "SE_Internals"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dims": [
+    14.513,
+    14.105,
+    12.039
+   ],
+   "world_loc": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "Spine1",
+   "type": "MESH",
+   "tris": 1566,
+   "verts": 2040,
+   "mats": [
+    "SE_Body"
+   ],
+   "loc": [
+    -0.0,
+    -1.611,
+    45.691
+   ],
+   "dims": [
+    11.761,
+    9.58,
+    5.425
+   ],
+   "world_loc": [
+    -0.0,
+    -1.611,
+    45.691
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [
+    [
+     "SurfaceDeform",
+     "SURFACE_DEFORM"
+    ]
+   ],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "Spine2",
+   "type": "MESH",
+   "tris": 1650,
+   "verts": 2079,
+   "mats": [
+    "SE_Body"
+   ],
+   "loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "dims": [
+    13.995,
+    11.503,
+    5.992
+   ],
+   "world_loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "parent": "Striker_Eureka",
+   "mods": [
+    [
+     "SurfaceDeform",
+     "SURFACE_DEFORM"
+    ]
+   ],
+   "uv": [
+    "map1"
+   ],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_blades",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dims": [
+    0.0,
+    2.3,
+    0.5
+   ],
+   "world_loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [
+    "UVMap"
+   ],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_chest",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "dims": [
+    23.631,
+    7.342,
+    18.097
+   ],
+   "world_loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.01.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    15.685,
+    -12.038,
+    37.556
+   ],
+   "dims": [
+    1.099,
+    0.0,
+    1.099
+   ],
+   "world_loc": [
+    15.685,
+    -12.038,
+    37.556
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.01.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    13.68,
+    -14.122,
+    34.316
+   ],
+   "dims": [
+    0.375,
+    0.0,
+    0.375
+   ],
+   "world_loc": [
+    13.68,
+    -14.122,
+    34.316
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.01.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -15.685,
+    -12.038,
+    37.556
+   ],
+   "dims": [
+    1.099,
+    0.0,
+    1.099
+   ],
+   "world_loc": [
+    -15.685,
+    -12.038,
+    37.556
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.01.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -13.68,
+    -14.122,
+    34.316
+   ],
+   "dims": [
+    0.375,
+    0.0,
+    0.375
+   ],
+   "world_loc": [
+    -13.68,
+    -14.122,
+    34.316
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.01_master.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    15.685,
+    -12.038,
+    37.556
+   ],
+   "dims": [
+    0.726,
+    7.987,
+    0.0
+   ],
+   "world_loc": [
+    15.685,
+    -12.038,
+    37.556
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.01_master.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    -15.685,
+    -12.038,
+    37.556
+   ],
+   "dims": [
+    0.726,
+    7.987,
+    0.0
+   ],
+   "world_loc": [
+    -15.685,
+    -12.038,
+    37.556
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.02.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    15.132,
+    -13.119,
+    36.185
+   ],
+   "dims": [
+    0.793,
+    0.0,
+    0.793
+   ],
+   "world_loc": [
+    15.132,
+    -13.119,
+    36.185
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.02.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -15.132,
+    -13.119,
+    36.185
+   ],
+   "dims": [
+    0.793,
+    0.0,
+    0.793
+   ],
+   "world_loc": [
+    -15.132,
+    -13.119,
+    36.185
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.03.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    14.423,
+    -13.662,
+    35.21
+   ],
+   "dims": [
+    0.75,
+    0.0,
+    0.75
+   ],
+   "world_loc": [
+    14.423,
+    -13.662,
+    35.21
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_index.03.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -14.423,
+    -13.662,
+    35.21
+   ],
+   "dims": [
+    0.75,
+    0.0,
+    0.75
+   ],
+   "world_loc": [
+    -14.423,
+    -13.662,
+    35.21
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.01.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    16.305,
+    -11.466,
+    36.616
+   ],
+   "dims": [
+    1.157,
+    0.0,
+    1.157
+   ],
+   "world_loc": [
+    16.305,
+    -11.466,
+    36.616
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.01.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    14.308,
+    -13.837,
+    33.26
+   ],
+   "dims": [
+    0.394,
+    0.0,
+    0.394
+   ],
+   "world_loc": [
+    14.308,
+    -13.837,
+    33.26
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.01.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -16.305,
+    -11.466,
+    36.616
+   ],
+   "dims": [
+    1.157,
+    0.0,
+    1.157
+   ],
+   "world_loc": [
+    -16.305,
+    -11.466,
+    36.616
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.01.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -14.308,
+    -13.837,
+    33.26
+   ],
+   "dims": [
+    0.394,
+    0.0,
+    0.394
+   ],
+   "world_loc": [
+    -14.308,
+    -13.837,
+    33.26
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.01_master.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    16.305,
+    -11.466,
+    36.616
+   ],
+   "dims": [
+    0.764,
+    8.405,
+    0.0
+   ],
+   "world_loc": [
+    16.305,
+    -11.466,
+    36.616
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.01_master.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    -16.305,
+    -11.466,
+    36.616
+   ],
+   "dims": [
+    0.764,
+    8.405,
+    0.0
+   ],
+   "world_loc": [
+    -16.305,
+    -11.466,
+    36.616
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.02.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    15.793,
+    -12.642,
+    35.176
+   ],
+   "dims": [
+    0.835,
+    0.0,
+    0.835
+   ],
+   "world_loc": [
+    15.793,
+    -12.642,
+    35.176
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.02.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -15.793,
+    -12.642,
+    35.176
+   ],
+   "dims": [
+    0.835,
+    0.0,
+    0.835
+   ],
+   "world_loc": [
+    -15.793,
+    -12.642,
+    35.176
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.03.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    15.07,
+    -13.281,
+    34.172
+   ],
+   "dims": [
+    0.788,
+    0.0,
+    0.788
+   ],
+   "world_loc": [
+    15.07,
+    -13.281,
+    34.172
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_middle.03.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -15.07,
+    -13.281,
+    34.172
+   ],
+   "dims": [
+    0.788,
+    0.0,
+    0.788
+   ],
+   "world_loc": [
+    -15.07,
+    -13.281,
+    34.172
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.01.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    16.752,
+    -9.507,
+    35.23
+   ],
+   "dims": [
+    1.007,
+    0.0,
+    1.007
+   ],
+   "world_loc": [
+    16.752,
+    -9.507,
+    35.23
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.01.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    14.918,
+    -11.567,
+    32.362
+   ],
+   "dims": [
+    0.344,
+    0.0,
+    0.344
+   ],
+   "world_loc": [
+    14.918,
+    -11.567,
+    32.362
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.01.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -16.752,
+    -9.507,
+    35.23
+   ],
+   "dims": [
+    1.007,
+    0.0,
+    1.007
+   ],
+   "world_loc": [
+    -16.752,
+    -9.507,
+    35.23
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.01.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -14.918,
+    -11.567,
+    32.362
+   ],
+   "dims": [
+    0.344,
+    0.0,
+    0.344
+   ],
+   "world_loc": [
+    -14.918,
+    -11.567,
+    32.362
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.01_master.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    16.752,
+    -9.507,
+    35.23
+   ],
+   "dims": [
+    0.665,
+    7.318,
+    0.0
+   ],
+   "world_loc": [
+    16.752,
+    -9.507,
+    35.23
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.01_master.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    -16.752,
+    -9.507,
+    35.23
+   ],
+   "dims": [
+    0.665,
+    7.318,
+    0.0
+   ],
+   "world_loc": [
+    -16.752,
+    -9.507,
+    35.23
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.02.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    16.276,
+    -10.491,
+    33.956
+   ],
+   "dims": [
+    0.727,
+    0.0,
+    0.727
+   ],
+   "world_loc": [
+    16.276,
+    -10.491,
+    33.956
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.02.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -16.276,
+    -10.491,
+    33.956
+   ],
+   "dims": [
+    0.727,
+    0.0,
+    0.727
+   ],
+   "world_loc": [
+    -16.276,
+    -10.491,
+    33.956
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.03.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    15.614,
+    -11.059,
+    33.117
+   ],
+   "dims": [
+    0.687,
+    0.0,
+    0.687
+   ],
+   "world_loc": [
+    15.614,
+    -11.059,
+    33.117
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_pinky.03.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -15.614,
+    -11.059,
+    33.117
+   ],
+   "dims": [
+    0.687,
+    0.0,
+    0.687
+   ],
+   "world_loc": [
+    -15.614,
+    -11.059,
+    33.117
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.01.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    16.642,
+    -10.543,
+    35.816
+   ],
+   "dims": [
+    1.157,
+    0.0,
+    1.157
+   ],
+   "world_loc": [
+    16.642,
+    -10.543,
+    35.816
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.01.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    14.664,
+    -12.926,
+    32.457
+   ],
+   "dims": [
+    0.394,
+    0.0,
+    0.394
+   ],
+   "world_loc": [
+    14.664,
+    -12.926,
+    32.457
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.01.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -16.642,
+    -10.543,
+    35.816
+   ],
+   "dims": [
+    1.157,
+    0.0,
+    1.157
+   ],
+   "world_loc": [
+    -16.642,
+    -10.543,
+    35.816
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.01.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -14.664,
+    -12.926,
+    32.457
+   ],
+   "dims": [
+    0.394,
+    0.0,
+    0.394
+   ],
+   "world_loc": [
+    -14.664,
+    -12.926,
+    32.457
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.01_master.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    16.642,
+    -10.543,
+    35.816
+   ],
+   "dims": [
+    0.764,
+    8.405,
+    0.0
+   ],
+   "world_loc": [
+    16.642,
+    -10.543,
+    35.816
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.01_master.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    -16.642,
+    -10.543,
+    35.816
+   ],
+   "dims": [
+    0.764,
+    8.405,
+    0.0
+   ],
+   "world_loc": [
+    -16.642,
+    -10.543,
+    35.816
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.02.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    16.138,
+    -11.723,
+    34.376
+   ],
+   "dims": [
+    0.835,
+    0.0,
+    0.835
+   ],
+   "world_loc": [
+    16.138,
+    -11.723,
+    34.376
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.02.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -16.138,
+    -11.723,
+    34.376
+   ],
+   "dims": [
+    0.835,
+    0.0,
+    0.835
+   ],
+   "world_loc": [
+    -16.138,
+    -11.723,
+    34.376
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.03.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    15.421,
+    -12.366,
+    33.371
+   ],
+   "dims": [
+    0.788,
+    0.0,
+    0.788
+   ],
+   "world_loc": [
+    15.421,
+    -12.366,
+    33.371
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_f_ring.03.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -15.421,
+    -12.366,
+    33.371
+   ],
+   "dims": [
+    0.788,
+    0.0,
+    0.788
+   ],
+   "world_loc": [
+    -15.421,
+    -12.366,
+    33.371
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_fk.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    10.895,
+    0.0,
+    10.895
+   ],
+   "world_loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_fk.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    10.895,
+    0.0,
+    10.895
+   ],
+   "world_loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_heel_ik.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 52,
+   "mats": [],
+   "loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    6.656,
+    1.603,
+    6.656
+   ],
+   "world_loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_heel_ik.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 52,
+   "mats": [],
+   "loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    6.656,
+    1.603,
+    6.656
+   ],
+   "world_loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_ik.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 8,
+   "mats": [],
+   "loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    11.44,
+    19.066,
+    0.0
+   ],
+   "world_loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_ik.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 8,
+   "mats": [],
+   "loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    11.44,
+    19.066,
+    0.0
+   ],
+   "world_loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_spin_ik.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 52,
+   "mats": [],
+   "loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    4.992,
+    4.992,
+    1.202
+   ],
+   "world_loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_spin_ik.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 52,
+   "mats": [],
+   "loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    4.992,
+    4.992,
+    1.202
+   ],
+   "world_loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_tweak.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    3.405,
+    3.405,
+    3.405
+   ],
+   "world_loc": [
+    6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_foot_tweak.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "dims": [
+    3.405,
+    3.405,
+    3.405
+   ],
+   "world_loc": [
+    -6.995,
+    3.14,
+    8.905
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_forearm_fk.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "dims": [
+    7.174,
+    14.349,
+    7.174
+   ],
+   "world_loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_forearm_fk.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    -17.604,
+    2.37,
+    50.402
+   ],
+   "dims": [
+    7.174,
+    14.349,
+    7.174
+   ],
+   "world_loc": [
+    -17.604,
+    2.37,
+    50.402
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_forearm_tweak.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "dims": [
+    3.587,
+    3.587,
+    3.587
+   ],
+   "world_loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_forearm_tweak.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    17.26,
+    -2.626,
+    45.265
+   ],
+   "dims": [
+    3.587,
+    3.587,
+    3.587
+   ],
+   "world_loc": [
+    17.26,
+    -2.626,
+    45.265
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_forearm_tweak.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -17.604,
+    2.37,
+    50.402
+   ],
+   "dims": [
+    3.587,
+    3.587,
+    3.587
+   ],
+   "world_loc": [
+    -17.604,
+    2.37,
+    50.402
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_forearm_tweak.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -17.26,
+    -2.626,
+    45.265
+   ],
+   "dims": [
+    3.587,
+    3.587,
+    3.587
+   ],
+   "world_loc": [
+    -17.26,
+    -2.626,
+    45.265
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_hand_fk.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    4.163,
+    0.0,
+    4.163
+   ],
+   "world_loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_hand_fk.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    4.163,
+    0.0,
+    4.163
+   ],
+   "world_loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_hand_ik.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 8,
+   "mats": [],
+   "loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    0.0,
+    9.107,
+    7.286
+   ],
+   "world_loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": null,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_hand_ik.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 8,
+   "mats": [],
+   "loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    0.0,
+    9.107,
+    7.286
+   ],
+   "world_loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": null,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_hand_tweak.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    1.301,
+    1.301,
+    1.301
+   ],
+   "world_loc": [
+    16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_hand_tweak.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "dims": [
+    1.301,
+    1.301,
+    1.301
+   ],
+   "world_loc": [
+    -16.917,
+    -7.622,
+    40.127
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_head",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    0.0,
+    -2.079,
+    65.583
+   ],
+   "dims": [
+    5.642,
+    0.0,
+    8.052
+   ],
+   "world_loc": [
+    0.0,
+    -2.079,
+    65.583
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_hips",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -0.0,
+    2.18,
+    39.882
+   ],
+   "dims": [
+    12.084,
+    5.493,
+    12.084
+   ],
+   "world_loc": [
+    -0.0,
+    2.18,
+    39.882
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_neck",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    0.0,
+    -2.709,
+    60.52
+   ],
+   "dims": [
+    4.765,
+    4.69,
+    5.251
+   ],
+   "world_loc": [
+    0.0,
+    -2.709,
+    60.52
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_palm.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 16,
+   "mats": [],
+   "loc": [
+    16.485,
+    -7.94,
+    37.735
+   ],
+   "dims": [
+    0.936,
+    2.966,
+    2.373
+   ],
+   "world_loc": [
+    16.485,
+    -7.94,
+    37.735
+   ],
+   "parent": null,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_palm.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 16,
+   "mats": [],
+   "loc": [
+    -16.485,
+    -7.94,
+    37.735
+   ],
+   "dims": [
+    0.936,
+    2.966,
+    2.373
+   ],
+   "world_loc": [
+    -16.485,
+    -7.94,
+    37.735
+   ],
+   "parent": null,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_root",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dims": [
+    99.302,
+    99.302,
+    0.0
+   ],
+   "world_loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shin_fk.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    7.797,
+    15.593,
+    7.797
+   ],
+   "world_loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shin_fk.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    7.797,
+    15.593,
+    7.797
+   ],
+   "world_loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shin_tweak.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    3.898,
+    3.898,
+    3.898
+   ],
+   "world_loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shin_tweak.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    6.969,
+    -0.05,
+    16.02
+   ],
+   "dims": [
+    3.898,
+    3.898,
+    3.898
+   ],
+   "world_loc": [
+    6.969,
+    -0.05,
+    16.02
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shin_tweak.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    3.898,
+    3.898,
+    3.898
+   ],
+   "world_loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shin_tweak.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -6.969,
+    -0.05,
+    16.02
+   ],
+   "dims": [
+    3.898,
+    3.898,
+    3.898
+   ],
+   "world_loc": [
+    -6.969,
+    -0.05,
+    16.02
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shoulder.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    10.525,
+    0.976,
+    61.492
+   ],
+   "dims": [
+    11.071,
+    12.106,
+    5.149
+   ],
+   "world_loc": [
+    10.525,
+    0.976,
+    61.492
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_shoulder.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    -10.525,
+    0.976,
+    61.492
+   ],
+   "dims": [
+    11.071,
+    12.106,
+    5.149
+   ],
+   "world_loc": [
+    -10.525,
+    0.976,
+    61.492
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_spine_fk",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -0.0,
+    -1.611,
+    45.691
+   ],
+   "dims": [
+    13.873,
+    0.0,
+    13.873
+   ],
+   "world_loc": [
+    -0.0,
+    -1.611,
+    45.691
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_spine_fk.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "dims": [
+    5.898,
+    0.0,
+    5.898
+   ],
+   "world_loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_spine_fk.002",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "dims": [
+    3.767,
+    0.0,
+    3.767
+   ],
+   "world_loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_spine_fk.003",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "dims": [
+    20.405,
+    0.0,
+    20.405
+   ],
+   "world_loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_fk.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    8.666,
+    17.332,
+    8.666
+   ],
+   "world_loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_fk.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    8.666,
+    17.332,
+    8.666
+   ],
+   "world_loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_ik.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 14,
+   "mats": [],
+   "loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    6.933,
+    17.332,
+    10.399
+   ],
+   "world_loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_ik.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 14,
+   "mats": [],
+   "loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    6.933,
+    17.332,
+    10.399
+   ],
+   "world_loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_ik_target.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    10.38,
+    -34.292,
+    20.201
+   ],
+   "dims": [
+    3.922,
+    3.922,
+    3.922
+   ],
+   "world_loc": [
+    10.38,
+    -34.292,
+    20.201
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_ik_target.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -10.38,
+    -34.292,
+    20.201
+   ],
+   "dims": [
+    3.922,
+    3.922,
+    3.922
+   ],
+   "world_loc": [
+    -10.38,
+    -34.292,
+    20.201
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_parent.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    9.751,
+    0.0,
+    9.751
+   ],
+   "world_loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_parent.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    9.751,
+    0.0,
+    9.751
+   ],
+   "world_loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_tweak.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    4.333,
+    4.333,
+    4.333
+   ],
+   "world_loc": [
+    5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_tweak.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    6.336,
+    -1.593,
+    31.621
+   ],
+   "dims": [
+    4.333,
+    4.333,
+    4.333
+   ],
+   "world_loc": [
+    6.336,
+    -1.593,
+    31.621
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_tweak.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "dims": [
+    4.333,
+    4.333,
+    4.333
+   ],
+   "world_loc": [
+    -5.728,
+    0.053,
+    40.107
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thigh_tweak.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -6.336,
+    -1.593,
+    31.621
+   ],
+   "dims": [
+    4.333,
+    4.333,
+    4.333
+   ],
+   "world_loc": [
+    -6.336,
+    -1.593,
+    31.621
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.01.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    15.643,
+    -10.043,
+    39.401
+   ],
+   "dims": [
+    0.598,
+    0.0,
+    0.598
+   ],
+   "world_loc": [
+    15.643,
+    -10.043,
+    39.401
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.01.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    12.728,
+    -13.123,
+    38.208
+   ],
+   "dims": [
+    0.609,
+    0.0,
+    0.609
+   ],
+   "world_loc": [
+    12.728,
+    -13.123,
+    38.208
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.01.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -15.643,
+    -10.043,
+    39.401
+   ],
+   "dims": [
+    0.598,
+    0.0,
+    0.598
+   ],
+   "world_loc": [
+    -15.643,
+    -10.043,
+    39.401
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.01.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -12.728,
+    -13.123,
+    38.208
+   ],
+   "dims": [
+    0.609,
+    0.0,
+    0.609
+   ],
+   "world_loc": [
+    -12.728,
+    -13.123,
+    38.208
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.01_master.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    15.643,
+    -10.043,
+    39.401
+   ],
+   "dims": [
+    0.65,
+    7.153,
+    0.0
+   ],
+   "world_loc": [
+    15.643,
+    -10.043,
+    39.401
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.01_master.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 6,
+   "mats": [],
+   "loc": [
+    -15.643,
+    -10.043,
+    39.401
+   ],
+   "dims": [
+    0.65,
+    7.153,
+    0.0
+   ],
+   "world_loc": [
+    -15.643,
+    -10.043,
+    39.401
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.02.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    14.729,
+    -10.317,
+    39.692
+   ],
+   "dims": [
+    1.045,
+    0.0,
+    1.045
+   ],
+   "world_loc": [
+    14.729,
+    -10.317,
+    39.692
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.02.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -14.729,
+    -10.317,
+    39.692
+   ],
+   "dims": [
+    1.045,
+    0.0,
+    1.045
+   ],
+   "world_loc": [
+    -14.729,
+    -10.317,
+    39.692
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.03.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    13.661,
+    -11.577,
+    39.139
+   ],
+   "dims": [
+    1.218,
+    0.0,
+    1.218
+   ],
+   "world_loc": [
+    13.661,
+    -11.577,
+    39.139
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_thumb.03.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -13.661,
+    -11.577,
+    39.139
+   ],
+   "dims": [
+    1.218,
+    0.0,
+    1.218
+   ],
+   "world_loc": [
+    -13.661,
+    -11.577,
+    39.139
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_toe.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    2.632,
+    0.0,
+    2.632
+   ],
+   "world_loc": [
+    8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_toe.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 32,
+   "mats": [],
+   "loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "dims": [
+    2.632,
+    0.0,
+    2.632
+   ],
+   "world_loc": [
+    -8.835,
+    -7.898,
+    1.144
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_torso",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 8,
+   "mats": [],
+   "loc": [
+    -0.0,
+    0.285,
+    42.786
+   ],
+   "dims": [
+    13.183,
+    13.183,
+    13.183
+   ],
+   "world_loc": [
+    -0.0,
+    0.285,
+    42.786
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_tweak_spine",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -0.0,
+    2.18,
+    39.882
+   ],
+   "dims": [
+    3.468,
+    3.468,
+    3.468
+   ],
+   "world_loc": [
+    -0.0,
+    2.18,
+    39.882
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_tweak_spine.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -0.0,
+    -1.611,
+    45.691
+   ],
+   "dims": [
+    1.475,
+    1.475,
+    1.475
+   ],
+   "world_loc": [
+    -0.0,
+    -1.611,
+    45.691
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_tweak_spine.002",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "dims": [
+    0.942,
+    0.942,
+    0.942
+   ],
+   "world_loc": [
+    -0.002,
+    -2.665,
+    48.445
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_tweak_spine.003",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "dims": [
+    5.101,
+    5.101,
+    5.101
+   ],
+   "world_loc": [
+    0.008,
+    -2.86,
+    50.318
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_tweak_spine.004",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    0.0,
+    -2.709,
+    60.52
+   ],
+   "dims": [
+    1.275,
+    1.275,
+    1.275
+   ],
+   "world_loc": [
+    0.0,
+    -2.709,
+    60.52
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_tweak_spine.005",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    0.0,
+    -2.394,
+    63.051
+   ],
+   "dims": [
+    1.275,
+    1.275,
+    1.275
+   ],
+   "world_loc": [
+    0.0,
+    -2.394,
+    63.051
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_fk.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    7.779,
+    15.557,
+    7.779
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_fk.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 34,
+   "mats": [],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    7.779,
+    15.557,
+    7.779
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_ik.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 14,
+   "mats": [],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    6.223,
+    15.557,
+    9.334
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_ik.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 14,
+   "mats": [],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    6.223,
+    15.557,
+    9.334
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_ik_target.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    26.549,
+    26.357,
+    44.848
+   ],
+   "dims": [
+    3.275,
+    3.275,
+    3.275
+   ],
+   "world_loc": [
+    26.549,
+    26.357,
+    44.848
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_ik_target.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -26.549,
+    26.357,
+    44.848
+   ],
+   "dims": [
+    3.275,
+    3.275,
+    3.275
+   ],
+   "world_loc": [
+    -26.549,
+    26.357,
+    44.848
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_parent.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    8.752,
+    0.0,
+    8.752
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_parent.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    8.752,
+    0.0,
+    8.752
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_tweak.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    3.889,
+    3.889,
+    3.889
+   ],
+   "world_loc": [
+    13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_tweak.L.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    15.388,
+    0.957,
+    57.724
+   ],
+   "dims": [
+    3.889,
+    3.889,
+    3.889
+   ],
+   "world_loc": [
+    15.388,
+    0.957,
+    57.724
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_tweak.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "dims": [
+    3.889,
+    3.889,
+    3.889
+   ],
+   "world_loc": [
+    -13.173,
+    -0.457,
+    65.045
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_upper_arm_tweak.R.001",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 48,
+   "mats": [],
+   "loc": [
+    -15.388,
+    0.957,
+    57.724
+   ],
+   "dims": [
+    3.889,
+    3.889,
+    3.889
+   ],
+   "world_loc": [
+    -15.388,
+    0.957,
+    57.724
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_VIS_thigh_ik_pole.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 2,
+   "mats": [],
+   "loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    0.0,
+    31.38,
+    0.0
+   ],
+   "world_loc": [
+    6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_VIS_thigh_ik_pole.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 2,
+   "mats": [],
+   "loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "dims": [
+    0.0,
+    31.38,
+    0.0
+   ],
+   "world_loc": [
+    -6.944,
+    -3.239,
+    23.134
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_VIS_upper_arm_ik_pole.L",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 2,
+   "mats": [],
+   "loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "dims": [
+    0.0,
+    26.196,
+    0.0
+   ],
+   "world_loc": [
+    17.604,
+    2.37,
+    50.402
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  },
+  {
+   "name": "WGT-Striker_Eureka_VIS_upper_arm_ik_pole.R",
+   "type": "MESH",
+   "tris": 0,
+   "verts": 2,
+   "mats": [],
+   "loc": [
+    -17.604,
+    2.37,
+    50.402
+   ],
+   "dims": [
+    0.0,
+    26.196,
+    0.0
+   ],
+   "world_loc": [
+    -17.604,
+    2.37,
+    50.402
+   ],
+   "parent": null,
+   "mods": [],
+   "uv": [],
+   "hide": false
+  }
+ ],
+ "armatures": [
+  {
+   "name": "Striker_Eureka",
+   "bones": 410
+  }
+ ],
+ "actions": [
+  {
+   "name": "L_Blade1Action",
+   "range": [
+    1.0,
+    25.0
+   ],
+   "fcurves": 3
+  },
+  {
+   "name": "L_Blade2Action",
+   "range": [
+    1.0,
+    25.0
+   ],
+   "fcurves": 3
+  },
+  {
+   "name": "R_Blade1Action",
+   "range": [
+    1.0,
+    25.0
+   ],
+   "fcurves": 3
+  },
+  {
+   "name": "R_Blade2Action",
+   "range": [
+    1.0,
+    25.0
+   ],
+   "fcurves": 3
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dots Stroke",
+   "users": 2,
+   "nodes": []
+  },
+  {
+   "name": "SE_Body",
+   "users": 7,
+   "nodes": [
+    {
+     "type": "FRAME",
+     "name": "Frame"
+    },
+    {
+     "type": "FRAME",
+     "name": "Frame.001"
+    },
+    {
+     "type": "MAPPING",
+     "name": "Mapping"
+    },
+    {
+     "type": "TEX_COORD",
+     "name": "Texture Coordinate"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture",
+     "image": "Striker 01_Body_BaseColor.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    },
+    {
+     "type": "REROUTE",
+     "name": "Reroute"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.001",
+     "image": "Striker 01_Body_OcclusionRoughnessMetallic.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.003",
+     "image": "Striker 01_Body_Normal.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "Non-Color"
+    },
+    {
+     "type": "NORMAL_MAP",
+     "name": "Normal Map"
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "Material Output"
+    },
+    {
+     "type": "MIX",
+     "name": "Mix"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "Separate RGB"
+    },
+    {
+     "type": "VALTORGB",
+     "name": "ColorRamp"
+    },
+    {
+     "type": "VALTORGB",
+     "name": "ColorRamp.001"
+    },
+    {
+     "type": "BSDF_PRINCIPLED",
+     "name": "Principled BSDF",
+     "principled": {
+      "Base Color": [
+       0.5879999995231628,
+       0.5879999995231628,
+       0.5879999995231628,
+       1.0
+      ],
+      "Metallic": 1.0,
+      "Roughness": 0.859,
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Alpha": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "SE_Internals",
+   "users": 58,
+   "nodes": [
+    {
+     "type": "FRAME",
+     "name": "Frame"
+    },
+    {
+     "type": "FRAME",
+     "name": "Frame.001"
+    },
+    {
+     "type": "MAPPING",
+     "name": "Mapping"
+    },
+    {
+     "type": "TEX_COORD",
+     "name": "Texture Coordinate"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture",
+     "image": "Striker 01_Internals_BaseColor.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    },
+    {
+     "type": "REROUTE",
+     "name": "Reroute"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.003",
+     "image": "Striker 01_Internals_Normal.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "Non-Color"
+    },
+    {
+     "type": "NORMAL_MAP",
+     "name": "Normal Map"
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "Material Output"
+    },
+    {
+     "type": "VALTORGB",
+     "name": "ColorRamp"
+    },
+    {
+     "type": "MIX",
+     "name": "Mix"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "Separate RGB"
+    },
+    {
+     "type": "VALTORGB",
+     "name": "ColorRamp.001"
+    },
+    {
+     "type": "BSDF_PRINCIPLED",
+     "name": "Principled BSDF",
+     "principled": {
+      "Base Color": [
+       0.5879999995231628,
+       0.5879999995231628,
+       0.5879999995231628,
+       1.0
+      ],
+      "Metallic": 1.0,
+      "Roughness": 0.859,
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Alpha": 1.0
+     }
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.001",
+     "image": "Striker 01_Internals_OcclusionRoughnessMetallic.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    }
+   ]
+  },
+  {
+   "name": "SE_Lights",
+   "users": 9,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "Material Output"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture",
+     "image": "Striker 01_Body_BaseColor.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    },
+    {
+     "type": "HUE_SAT",
+     "name": "Hue Saturation Value"
+    },
+    {
+     "type": "BSDF_PRINCIPLED",
+     "name": "Principled BSDF",
+     "principled": {
+      "Base Color": [
+       0.800000011920929,
+       0.800000011920929,
+       0.800000011920929,
+       1.0
+      ],
+      "Metallic": 0.0,
+      "Roughness": 0.5,
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 6.0,
+      "Alpha": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "SE_Limbs",
+   "users": 59,
+   "nodes": [
+    {
+     "type": "FRAME",
+     "name": "Frame"
+    },
+    {
+     "type": "FRAME",
+     "name": "Frame.001"
+    },
+    {
+     "type": "MAPPING",
+     "name": "Mapping"
+    },
+    {
+     "type": "TEX_COORD",
+     "name": "Texture Coordinate"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture",
+     "image": "Striker 01_Limbs_BaseColor.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    },
+    {
+     "type": "REROUTE",
+     "name": "Reroute"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.001",
+     "image": "Striker 01_Limbs_OcclusionRoughnessMetallic.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.003",
+     "image": "Striker 01_Limbs_Normal.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true,
+     "colorspace": "sRGB"
+    },
+    {
+     "type": "NORMAL_MAP",
+     "name": "Normal Map"
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "Material Output"
+    },
+    {
+     "type": "MIX",
+     "name": "Mix"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "Separate RGB"
+    },
+    {
+     "type": "VALTORGB",
+     "name": "ColorRamp"
+    },
+    {
+     "type": "VALTORGB",
+     "name": "ColorRamp.001"
+    },
+    {
+     "type": "BSDF_PRINCIPLED",
+     "name": "Principled BSDF",
+     "principled": {
+      "Base Color": [
+       0.5879999995231628,
+       0.5879999995231628,
+       0.5879999995231628,
+       1.0
+      ],
+      "Metallic": 1.0,
+      "Roughness": 0.859,
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Alpha": 1.0
+     }
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "name": "PRB_STK_ArmsLegs_AlbedoTransparency.1002.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//..\\..\\prb_stk_still.dlc\\Assets\\Texture2D\\PRB_STK_ArmsLegs_AlbedoTransparency.1002.png"
+  },
+  {
+   "name": "Striker 01_Body_BaseColor.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//Textures\\Striker 01_Body_BaseColor.png"
+  },
+  {
+   "name": "Striker 01_Body_Normal.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "Non-Color",
+   "filepath": "//Textures\\Striker 01_Body_Normal.png"
+  },
+  {
+   "name": "Striker 01_Body_OcclusionRoughnessMetallic.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//Textures\\Striker 01_Body_OcclusionRoughnessMetallic.png"
+  },
+  {
+   "name": "Striker 01_Internals_BaseColor.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//Textures\\Striker 01_Internals_BaseColor.png"
+  },
+  {
+   "name": "Striker 01_Internals_Normal.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "Non-Color",
+   "filepath": "//Textures\\Striker 01_Internals_Normal.png"
+  },
+  {
+   "name": "Striker 01_Internals_OcclusionRoughnessMetallic.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//Textures\\Striker 01_Internals_OcclusionRoughnessMetallic.png"
+  },
+  {
+   "name": "Striker 01_Limbs_BaseColor.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//Textures\\Striker 01_Limbs_BaseColor.png"
+  },
+  {
+   "name": "Striker 01_Limbs_Normal.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//Textures\\Striker 01_Limbs_Normal.png"
+  },
+  {
+   "name": "Striker 01_Limbs_OcclusionRoughnessMetallic.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "colorspace": "sRGB",
+   "filepath": "//Textures\\Striker 01_Limbs_OcclusionRoughnessMetallic.png"
+  }
+ ],
+ "lights": [
+  {
+   "name": "Area",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    5.13,
+    -4.92,
+    42.4
+   ]
+  },
+  {
+   "name": "Area.001",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    5.04,
+    -4.77,
+    42.35
+   ]
+  },
+  {
+   "name": "Area.002",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    -5.13,
+    -4.92,
+    42.4
+   ]
+  },
+  {
+   "name": "Area.003",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    -5.04,
+    -4.77,
+    42.35
+   ]
+  },
+  {
+   "name": "Area.004",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    0.0,
+    -4.15,
+    67.87
+   ]
+  },
+  {
+   "name": "Area.005",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    0.0,
+    -7.5,
+    65.99
+   ]
+  },
+  {
+   "name": "Area.006",
+   "type": "AREA",
+   "energy": 589.0486450195312,
+   "color": [
+    0.5706473588943481,
+    0.8869426846504211,
+    1.0
+   ],
+   "loc": [
+    19.9,
+    -7.66,
+    41.34
+   ]
+  },
+  {
+   "name": "Area.007",
+   "type": "AREA",
+   "energy": 589.0486450195312,
+   "color": [
+    0.5706473588943481,
+    0.8869426846504211,
+    1.0
+   ],
+   "loc": [
+    -19.9,
+    -7.66,
+    41.34
+   ]
+  },
+  {
+   "name": "Area.008",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    10.07,
+    -5.7,
+    59.48
+   ]
+  },
+  {
+   "name": "Area.009",
+   "type": "AREA",
+   "energy": 392.6990966796875,
+   "color": [
+    0.8794688582420349,
+    0.9709928035736084,
+    1.0
+   ],
+   "loc": [
+    -10.07,
+    -5.7,
+    59.48
+   ]
+  }
+ ],
+ "world": {
+  "color": [
+   0.05087608844041824,
+   0.05087608844041824,
+   0.05087608844041824,
+   1.0
+  ],
+  "strength": 1.0
+ },
+ "bbox": {
+  "min": [
+   -49.65,
+   -49.65,
+   -0.25
+  ],
+  "max": [
+   49.65,
+   49.65,
+   76.6
+  ]
+ },
+ "collections": [
+  "Striker_Eureka",
+  "WGTS_Striker_Eureka"
+ ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.blend
+*.blend1
+tools/shots/
+tools/*.glb
+tools/*.bak
+tools/rig_dump.txt
+tools/front.png
+tools/q34.png
+STRIKER EUREKA FINAL/_frames/
+.DS_Store

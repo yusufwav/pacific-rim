@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>STRIKER EUREKA — Mark V Archive</title>
+<link rel="icon" href="data:," />
+<meta name="description" content="A real-time Three.js showcase of Striker Eureka, Australia's Mark V Jaeger." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="scene" aria-label="Real-time render of Striker Eureka in the rain"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="hud">
+    <header class="topbar">
+      <div class="brand"><span class="mark"></span>PACIFIC RIM <span class="dim">/ JAEGER PROGRAM</span></div>
+      <div class="topbar-right">
+        <span class="chip">MARK V</span>
+        <span class="fps" id="fps">—</span>
+      </div>
+    </header>
+
+    <aside class="rail rail-left" aria-hidden="true">
+      <span>SHATTERDOME — SYDNEY</span>
+      <span class="rule"></span>
+      <span>34°02′S / 151°12′E</span>
+      <span class="rule"></span>
+      <span class="live">LIVE FEED</span>
+    </aside>
+
+    <aside class="rail rail-right" aria-hidden="true">
+      <span>UNIT 005</span>
+      <span class="rule"></span>
+      <span>STRK-ERK</span>
+    </aside>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i>KAIJU DEFENCE ARCHIVE // FILE 005</p>
+        <h1>STRIKER<br /><em>EUREKA</em></h1>
+        <p class="lede">Australia's last line of defence. Built in Sydney, built for speed — the only Mark V ever to stand in the breach and walk away.</p>
+
+        <dl class="specs">
+          <div><dt>HEIGHT</dt><dd>76.2 <small>M</small></dd></div>
+          <div><dt>CREW</dt><dd>2 <small>PILOTS</small></dd></div>
+          <div><dt>CLASS</dt><dd>V</dd></div>
+          <div><dt>STATUS</dt><dd class="ok">ACTIVE</dd></div>
+        </dl>
+
+        <div class="actions">
+          <button class="cta" id="scan-btn"><span class="dot"></span>RUN DEEP SCAN</button>
+          <button class="cta" id="bay-btn" disabled><span class="dot"></span><span id="bay-label">OPEN BAY</span></button>
+          <a class="ghost" href="#detector">DETECTOR ARRAY <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="reticle" aria-hidden="true">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <span class="tag">STRK-ERK // MARK V</span>
+        <span class="tag2">SYNC 98.6%</span>
+      </div>
+    </section>
+
+    <div class="statusbar" aria-hidden="true">
+      <span>CONN-PACIFIC // 2025.08.11</span>
+      <span class="scroll-cue">SCROLL TO ENGAGE <i></i></span>
+      <span id="drawcalls">—</span>
+    </div>
+
+    <section class="section detector" id="detector">
+      <div class="detector-copy">
+        <p class="eyebrow"><i></i>SECTION 02 — SENSOR ARRAY</p>
+        <h2>DETECTOR</h2>
+        <p class="lede">Every Jaeger casts a wake. The detector reads pressure, heat and electromagnetic bleed long before visual contact — a proximity sweep that paints the target in wire, then hands the rig over to you.</p>
+
+        <div class="readout-grid">
+          <div><span class="k">PROXIMITY</span><span class="v" id="ro-prox">—</span></div>
+          <div><span class="k">MASS</span><span class="v">1 980 T</span></div>
+          <div><span class="k">CORE TEMP</span><span class="v" id="ro-temp">—</span></div>
+          <div><span class="k">DRIFT</span><span class="v" id="ro-drift">—</span></div>
+        </div>
+
+        <div class="detector-actions">
+          <button class="cta" id="rescan"><span class="dot"></span>RE-RUN SWEEP</button>
+          <span class="mono">TEARDOWN MODULE — IN FABRICATION</span>
+        </div>
+      </div>
+
+      <div class="radar" aria-hidden="true">
+        <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+        <div class="sweep"></div>
+        <div class="blip b1"></div><div class="blip b2"></div><div class="blip b3"></div>
+        <span class="mono radar-label">THERMAL MASS TRACKING</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>FAN PROJECT // MODEL: STRIKER EUREKA RIGGED</span>
+      <span>THREE.JS — REAL-TIME, NO PRE-RENDER</span>
+      <span>2026</span>
+    </footer>
+  </div>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-mark"><span></span><span></span><span></span></div>
+      <p class="loader-label">JAEGER OS <span>// BOOT SEQUENCE</span></p>
+      <h2>STRIKER EUREKA</h2>
+      <div class="bar"><i id="bar-fill"></i></div>
+      <div class="loader-meta">
+        <span id="loader-status">ESTABLISHING NEURAL HANDSHAKE</span>
+        <span id="loader-pct">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
