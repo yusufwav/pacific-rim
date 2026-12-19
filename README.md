@@ -104,8 +104,9 @@ https://sketchfab.com/3d-models/striker-eurekastriker-berserkerrigged-bb0d95c2ba
   back to the static GLB if it fails to load**; set the flag false (or
   delete the file) to revert instantly. Idle fades to the bind pose while a
   scan runs so the static wire overlay still aligns; rain splash points are
-  sampled at bind pose, so the head turn can leave a few head impacts at the
-  old position (not visible at scene scale).
+  recomputed from the live skeleton and bone hierarchy every frame, so the
+  impacts stay on the armour through the head turn and the bay squat (the
+  static fallback path keeps bind-pose points).
 - **Walk archive:** the earlier 20 s two-step walk-in-place idle is kept
   intact at `public/assets/striker-walk.glb`, with its authoring script
   `tools/build_walk.py` and rig copy `tools/striker-walk.blend`. The archived
@@ -145,7 +146,11 @@ https://sketchfab.com/3d-models/striker-eurekastriker-berserkerrigged-bb0d95c2ba
   SurfaceDeform meshes are baked at frame 1, then the pre-cut backup chest
   and the original `ChestFoillerMesh` (rendered as the aperture-cut
   `Bay_FoilCut` copy) are excluded; textures are downscaled to 2K in memory
-  exactly as `build_idle.py` does. Rollback: `tools/striker-anim-v1.glb` is
+  exactly as `build_idle.py` does. Because the Spine bake ships static (no
+  skin, no bone parent), `mech.js` rigid-attaches Spine1/Spine2 to
+  `DEF-spine.001` / `DEF-spine.002` at load (bind world transform
+  preserved), so the waist plates follow the squat and settle back at
+  bind when standing. Rollback: `tools/striker-anim-v1.glb` is
   the previous shipped bay (fixed barrels, no pop-out) and
   `tools/striker-anim-prebay.glb` predates the bay entirely; copy either
   over `striker-anim.glb` to revert.
