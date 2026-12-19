@@ -741,7 +741,15 @@ function addWireOverlay(group, gltf) {
 
 /* --------------------------- splash points ------------------------ */
 
-function sampleSurfacePoints(group, meshes, target) {
+/* Sampled on the bind pose, but each point keeps enough provenance to be
+ * recomputed live (rain.js does this every frame on the animated path):
+ * the source mesh + vertex index and, for skinned meshes, the vertex's
+ * skin indices/weights and bind matrices. Rigid meshes (most of this
+ * model — bone-parented plates and limbs) just need their live
+ * matrixWorld; skinned ones (foil, neck) go through the skeleton's
+ * boneMatrices exactly like the skinning shader. On the static fallback
+ * path the points are frozen at bind, which is correct there. */
+function sampleSurfacePoints(group, meshes, target, dynamic = false) {
   group.updateMatrixWorld(true);
 
   const pool = [];
@@ -766,16 +774,28 @@ function sampleSurfacePoints(group, meshes, target) {
     }
     const mesh = entry.mesh;
     const i = (Math.random() * mesh.geometry.attributes.position.count) | 0;
-    const pos = new THREE.Vector3().fromBufferAttribute(mesh.geometry.attributes.position, i);
-    const nor = new THREE.Vector3().fromBufferAttribute(mesh.geometry.attributes.normal, i).normalize();
-    pos.applyMatrix4(mesh.matrixWorld);
-    nor.transformDirection(mesh.matrixWorld);
+    const localPos = new THREE.Vector3().fromBufferAttribute(mesh.geometry.attributes.position, i);
+    const localNor = new THREE.Vector3().fromBufferAttribute(mesh.geometry.attributes.normal, i).normalize();
+    const pos = localPos.clone().applyMatrix4(mesh.matrixWorld);
+    const nor = localNor.clone().transformDirection(mesh.matrixWorld);
 
     if (pos.y < 1.2) continue;
     // rain hits top surfaces; allow some side spray
     const upBias = nor.y > 0.12;
     if (!upBias && Math.random() > 0.22) continue;
-    points.push({ p: pos, n: nor });
+    const point = { p: pos, n: nor, mesh, dyn: dynamic, localPos, localNor };
+    if (mesh.isSkinnedMesh && mesh.skeleton) {
+      point.skeleton = mesh.skeleton;
+      point.bindMatrix = mesh.bindMatrix.clone();
+      point.bindMatrixInverse = mesh.bindMatrixInverse.clone();
+      point.bindPos = localPos.clone().applyMatrix4(point.bindMatrix);
+      point.bindNor = localNor.clone().transformDirection(point.bindMatrix);
+      const si = mesh.geometry.attributes.skinIndex;
+      const sw = mesh.geometry.attributes.skinWeight;
+      point.skinIndex = [0, 1, 2, 3].map((k) => si.getComponent(i, k));
+      point.skinWeight = [0, 1, 2, 3].map((k) => sw.getComponent(i, k));
+    }
+    points.push(point);
   }
 
   return points;

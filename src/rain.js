@@ -206,9 +206,12 @@ export class RainSystem {
     const n = new Float32Array(count * 3);
     const phase = new Float32Array(count);
     const scale = new Float32Array(count);
+    const src = new Uint32Array(count);
 
     for (let i = 0; i < count; i++) {
-      const s = points[(Math.random() * points.length) | 0];
+      const si = (Math.random() * points.length) | 0;
+      const s = points[si];
+      src[i] = si;
       p[i * 3] = s.p.x;
       p[i * 3 + 1] = s.p.y;
       p[i * 3 + 2] = s.p.z;
@@ -282,6 +285,116 @@ export class RainSystem {
     mesh.name = 'surface-splash';
     mesh.layers.set(1);
     (this.mechGroup || this.group).add(mesh);
+
+    // Live surface tracking: the sampled points carry their source mesh /
+    // skinning provenance (see mech.js sampleSurfacePoints). On the
+    // animated path their instance positions are recomputed from the live
+    // skeleton every frame in update(); on the static fallback they stay
+    // at the bind positions filled in above.
+    this._splashMesh = mesh;
+    this._splashPoints = points;
+    this._splashSrc = src;
+    this._splashPosData = p;
+    this._splashNorData = n;
+    this._splashPosAttr = geo.getAttribute('aPos');
+    this._splashNorAttr = geo.getAttribute('aNormal');
+    this._splashLive = points.some((pt) => pt.dyn && pt.mesh);
+    if (this._splashLive) {
+      this._splashStamp = new Uint32Array(points.length);
+      this._splashFrame = 0;
+      this._dynPos = new Float32Array(points.length * 3);
+      this._dynNor = new Float32Array(points.length * 3);
+      this._spA = new THREE.Vector3();
+      this._spN = new THREE.Vector3();
+      this._spInv = new THREE.Matrix4();
+    }
+  }
+
+  /* Recompute dynamic splash instance positions/normals from the live
+   * pose. Each unique source point is skinned once per frame (frame-stamp
+   * cache); instances sharing a source point reuse the result. Positions
+   * are written in the splash mesh's parent (mech group) space, matching
+   * the bind-pose fill at build time. */
+  #updateSurfaceSplashes() {
+    const parent = this._splashMesh.parent;
+    if (!parent) return;
+    parent.updateMatrixWorld(true);
+    const inv = this._spInv.copy(parent.matrixWorld).invert();
+
+    let frame = this._splashFrame + 1;
+    if (frame >= 0xffffffff) {
+      this._splashStamp.fill(0);
+      frame = 1;
+    }
+    this._splashFrame = frame;
+
+    const points = this._splashPoints;
+    const stamp = this._splashStamp;
+    const dynPos = this._dynPos;
+    const dynNor = this._dynNor;
+    const posData = this._splashPosData;
+    const norData = this._splashNorData;
+    const A = this._spA;
+    const N = this._spN;
+    let wrote = false;
+
+    for (let j = 0; j < this._splashSrc.length; j++) {
+      const si = this._splashSrc[j];
+      const pt = points[si];
+      if (!pt.dyn) continue;
+
+      if (stamp[si] !== frame) {
+        stamp[si] = frame;
+        if (pt.skeleton && pt.skeleton.boneMatrices) {
+          // mirror the skinning shader: bindMatrix * pos, weighted bone
+          // matrices, bindMatrixInverse back to mesh local space
+          const bm = pt.skeleton.boneMatrices;
+          const bp = pt.bindPos;
+          const bn = pt.bindNor;
+          A.set(0, 0, 0);
+          N.set(0, 0, 0);
+          for (let k = 0; k < 4; k++) {
+            const w = pt.skinWeight[k];
+            if (!w) continue;
+            const o = pt.skinIndex[k] * 16;
+            A.x += w * (bm[o] * bp.x + bm[o + 4] * bp.y + bm[o + 8] * bp.z + bm[o + 12]);
+            A.y += w * (bm[o + 1] * bp.x + bm[o + 5] * bp.y + bm[o + 9] * bp.z + bm[o + 13]);
+            A.z += w * (bm[o + 2] * bp.x + bm[o + 6] * bp.y + bm[o + 10] * bp.z + bm[o + 14]);
+            N.x += w * (bm[o] * bn.x + bm[o + 4] * bn.y + bm[o + 8] * bn.z);
+            N.y += w * (bm[o + 1] * bn.x + bm[o + 5] * bn.y + bm[o + 9] * bn.z);
+            N.z += w * (bm[o + 2] * bn.x + bm[o + 6] * bn.y + bm[o + 10] * bn.z);
+          }
+          A.applyMatrix4(pt.bindMatrixInverse);
+          N.transformDirection(pt.bindMatrixInverse);
+          A.applyMatrix4(pt.mesh.matrixWorld);
+          N.transformDirection(pt.mesh.matrixWorld);
+        } else {
+          A.copy(pt.localPos).applyMatrix4(pt.mesh.matrixWorld);
+          N.copy(pt.localNor).transformDirection(pt.mesh.matrixWorld);
+        }
+        A.applyMatrix4(inv);
+        N.transformDirection(inv);
+        dynPos[si * 3] = A.x;
+        dynPos[si * 3 + 1] = A.y;
+        dynPos[si * 3 + 2] = A.z;
+        dynNor[si * 3] = N.x;
+        dynNor[si * 3 + 1] = N.y;
+        dynNor[si * 3 + 2] = N.z;
+      }
+
+      posData[j * 3] = dynPos[si * 3];
+      posData[j * 3 + 1] = dynPos[si * 3 + 1];
+      posData[j * 3 + 2] = dynPos[si * 3 + 2];
+      norData[j * 3] = dynNor[si * 3];
+      norData[j * 3 + 1] = dynNor[si * 3 + 1];
+      norData[j * 3 + 2] = dynNor[si * 3 + 2];
+      wrote = true;
+    }
+
+    if (wrote) {
+      this._splashPosAttr.needsUpdate = true;
+      this._splashNorAttr.needsUpdate = true;
+    }
   }
 
   #buildGroundRings(spread) {
@@ -361,6 +474,8 @@ export class RainSystem {
     if (this.rainMat) this.rainMat.uniforms.uTime.value = time;
     if (this.splashMat) this.splashMat.uniforms.uTime.value = time;
     if (this.groundMat) this.groundMat.uniforms.uTime.value = time;
+    // keep surface splashes glued to the (possibly crouching) armour
+    if (this._splashLive) this.#updateSurfaceSplashes();
     // keep beam-cone rain lighting aligned as the mech group turns/bobs
     if (this.beamData?.length && this.rainMat && this.mechGroup) {
       const u = this.rainMat.uniforms;
