@@ -120,7 +120,11 @@ export async function loadMech({ onProgress }) {
       // deltas so they can layer over the full Idle action (see below).
       const bind = new Map();
       gltf.scene.traverse((o) => {
-        if (!o.name) return;
+        // first wins: the Bay door bone and its mesh child share a name
+        // ("Bay_Door.R" x2); the bone is visited first and is the node the
+        // tracks bind to. Taking the child's bind instead would leave the
+        // door ~0.9° off at both ends of its travel.
+        if (!o.name || bind.has(o.name)) return;
         bind.set(o.name, {
           position: o.position.clone(),
           quaternion: o.quaternion.clone(),
@@ -273,9 +277,29 @@ export async function loadMech({ onProgress }) {
   const headLiftNode = makeServo(headBone, 'HeadLiftServo');
   const headDeformLiftNode = makeServo(deformHeadBone, 'HeadDeformLiftServo');
 
+  /* Spine1/Spine2 are the segmented waist/torso plates. In Blender they
+   * follow the torso via a SurfaceDeform onto the skinned foil, but the
+   * export prep baked that deform at frame 1 and cleared the modifier, so
+   * in the GLB they are static meshes under the armature root — no skin,
+   * no bone parent. They therefore never follow the torso: when the bay
+   * squat drops/pitches the chest and pelvis, the plates stay upright at
+   * standing height around them. Rigid-attach each plate to the DEF-spine
+   * bone at its height; attach() preserves the bind world transform, so
+   * the standing pose is unchanged and the plates pitch/drop with the
+   * squat (and settle back to bind when standing). The skinned foil above
+   * them still bends smoothly underneath. */
+  group.updateMatrixWorld(true);
+  const attachSpinePlate = (meshName, boneNames) => {
+    const mesh = root.getObjectByName(meshName);
+    const bone = boneNames.map((n) => root.getObjectByName(n)).find((o) => o && o.isBone);
+    if (mesh && bone) bone.attach(mesh);
+  };
+  attachSpinePlate('Spine1', ['DEF-spine001', 'DEF-spine.001']);
+  attachSpinePlate('Spine2', ['DEF-spine002', 'DEF-spine.002']);
+
   // points on the armour for rain impacts (sampled before the merge)
   group.updateMatrixWorld(true);
-  const splashPoints = sampleSurfacePoints(group, meshes, 3200);
+  const splashPoints = sampleSurfacePoints(group, meshes, 3200, !!mixer);
 
   // Static path: 122 separate meshes share 5 materials; bake their node
   // transforms and merge them so each material costs one draw call instead
